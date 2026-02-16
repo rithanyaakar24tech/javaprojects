@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <groups>
+  <run>
+  
+  <include name="SmokeTesting"/>
+    <include name="SanityTesting"/>
+
+
+  </run>
+  
+  
+  </groups>
+    <classes>
+      <class name="org.Main.RegisterNew"/>
+      <class name="org.Main.LoginNew"/>
+      <class name="org.Main.MainAdactin"/>
+      <class name="org.Main.LoginAdactin"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
